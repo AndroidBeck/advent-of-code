@@ -3,7 +3,6 @@ import java.security.MessageDigest
 import kotlin.io.path.Path
 import kotlin.io.path.readText
 import Direction.*
-import javax.swing.text.html.HTML.Tag.S
 
 /**
  * Reads lines from the given input txt file.
