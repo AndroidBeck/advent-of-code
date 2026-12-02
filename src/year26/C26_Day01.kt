@@ -1,7 +1,6 @@
 package year26
 
 import println
-import kotlin.collections.sorted
 
 fun main() {
     val ids = readInput26(name = "Day01").map { it.toInt() }
