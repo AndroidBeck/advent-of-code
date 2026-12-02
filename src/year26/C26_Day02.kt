@@ -19,8 +19,27 @@ fun main() {
         from = to
     }
     println("\nPart1: $totalDist")
-    // distancesMap.entries.joinToString { "${it.key}: ${it.value}" }.println()
+    // distancesMap.entries.joinToString { "${it.key}: ${it.value}\n" }.println()
 
+    print("\nPart2: ")
+    val quantityMap = mutableMapOf<Char, Int>()
+    instructions.forEach { c ->
+        quantityMap[c] = quantityMap.getOrDefault(c, 0) + 1
+    }
+
+    quantityMap.entries.joinToString { "${it.key}: ${it.value}" }.println()
+
+    var from2 = 'r'
+    var maxDist = 0
+    val betterPattern = "rvbgyo"
+    betterPattern.forEach { c ->
+        quantityMap[c]?.let {
+            maxDist += calcDistance(from2, c, pattern)
+            maxDist += (it - 1) * pattern.length
+            from2 = c
+        }
+    }
+    println("$maxDist")
 }
 
 private fun calcDistance(from: Char, to: Char, pattern: String): Int {
