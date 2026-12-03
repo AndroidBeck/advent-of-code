@@ -1,3 +1,5 @@
+package year24
+
 fun locksAndKeys(input: String): Int {
     val blocks = input.split("\n\r\n").map { it.trim().lines() }
     val locks = mutableListOf<IntArray>()
@@ -40,8 +42,8 @@ private fun fits(lock: IntArray, key: IntArray): Boolean {
 }
 
 fun main() {
-    val testInput = readText("Day25_test")
-    val input = readText("Day25")
+    val testInput = readText("year24/Day25_test")
+    val input = readText("year24/Day25")
 
     check(locksAndKeys(testInput) == 3)
     locksAndKeys(input).println()

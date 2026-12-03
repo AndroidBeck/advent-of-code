@@ -1,3 +1,5 @@
+package year24
+
 fun parseInputAndCalcMultiplicationsSum(input: String): Int {
     val regex = Regex("mul\\((-?\\d+),(-?\\d+)\\)")
     val pairs = regex.findAll(input).map { matchResult ->
@@ -37,7 +39,7 @@ fun main() {
     check(parseInputAndCalcMultiplicationsSum("Some text mul(1,2) other text mul(3,5) and mul(3,4)\n") == 29)
     check(parseInputAndCalcMultiplicationsSum("Some text mul(1, 2) other text mul(3,5) and mul(3,4)\n") == 27)
 
-    val input = readText("Day03")
+    val input = readText("year24/Day03")
     parseInputAndCalcMultiplicationsSum(input).println()
 
     check(calcMultSumWithStartStop("xmul(2,4)&mul[3,7]!^don't()_mul(5,5)+mul(32,64](mul(11,8)undo()?mul(8,5))") == 48)

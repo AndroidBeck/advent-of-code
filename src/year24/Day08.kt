@@ -1,3 +1,5 @@
+package year24
+
 fun calcAntinodes(field: List<String>, isResonant: Boolean = false): Int {
     val n = field.size
     val antennasMap = mutableMapOf<Char, MutableList<Coordinate>>()
@@ -74,10 +76,10 @@ private fun findResonantAntinodesInBordersFromPair(node1: Coordinate, node2: Coo
 }
 
 fun main() {
-    val testInput = readInput("Day08_test")
+    val testInput = readInput("year24/Day08_test")
     check(calcAntinodes(testInput) == 14)
 
-    val input = readInput("Day08")
+    val input = readInput("year24/Day08")
     calcAntinodes(input).println()
 
     // Part 2

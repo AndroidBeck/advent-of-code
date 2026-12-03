@@ -1,8 +1,10 @@
+package year24
+
 import java.math.BigInteger
 import java.security.MessageDigest
 import kotlin.io.path.Path
 import kotlin.io.path.readText
-import Direction.*
+import year24.Direction.*
 
 /**
  * Reads lines from the given input txt file.

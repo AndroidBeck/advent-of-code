@@ -1,3 +1,7 @@
+package year24
+
+import kotlin.invoke
+
 private const val EMPTY = '.'
 private const val BARRIER = '#'
 private const val START = 'S'
@@ -6,7 +10,7 @@ private const val END = 'E'
 fun calcCheatsSavingPs(matrix: List<String>, needSave: Int = 100, cheatLength: Int = 2, debug: Boolean = false): Int {
     val n = matrix.size
     val scores = Array(n) { IntArray(n) { Int.MAX_VALUE } }
-    var start = Coordinate (1, 1)
+    var start = Coordinate(1, 1)
     var finish = Coordinate(n -1, n - 1)
     matrix.forEachIndexed { i, line ->
         line.forEachIndexed { j, c ->
@@ -61,8 +65,8 @@ fun calcCheatsSavingPs(matrix: List<String>, needSave: Int = 100, cheatLength: I
 }
 
 fun main() {
-    val testInput = readInput("Day20_test")
-    val input = readInput("Day20")
+    val testInput = readInput("year24/Day20_test")
+    val input = readInput("year24/Day20")
     check(calcCheatsSavingPs(testInput, needSave = 64, debug = false) == 1)
     check(calcCheatsSavingPs(input, debug = false) == 1497) // 1497 (Part 1)
 

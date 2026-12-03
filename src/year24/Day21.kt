@@ -1,3 +1,5 @@
+package year24
+
 /**
  *
  * This task is in process.. AoC is Finished and I decided to stop here at a meaningful number of 42 solves tasks!
@@ -72,8 +74,8 @@ fun calcSequenceOnDirectionalKeypad(code: String): String {
 }
 
 fun main() {
-    val testInput = readInput("Day21_test")
-    val input = readInput("Day21")
+    val testInput = readInput("year24/Day21_test")
+    val input = readInput("year24/Day21")
 
 //    029A: <vA<AA>>^AvAA<^A>A<v<A>>^AvA^A<vA>^A<v<A>^A>AAvA^A<v<A>A>^AAAvA<^A>A
 //    980A: <v<A>>^AAAvA^A<vA<AA>>^AvAA<^A>A<v<A>A>^AAAvA<^A>A<vA>^A<A>A

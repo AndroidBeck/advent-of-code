@@ -1,3 +1,5 @@
+package year24
+
 import java.util.PriorityQueue
 
 private data class PrizeRequest(val a: CoordinateL, val b: CoordinateL, val prizeLoc: CoordinateL)
@@ -65,8 +67,8 @@ private fun minCostToReachThePrizeP2(request: PrizeRequest): Long {
 }
 
 fun main() {
-    val testInput = readText("Day13_test")
-    val input = readText("Day13")
+    val testInput = readText("year24/Day13_test")
+    val input = readText("year24/Day13")
     check(minTokensToWinMaxPrizes(testInput) == 480L)
     minTokensToWinMaxPrizes(input).println()
     minTokensToWinMaxPrizes(input, part2 = true).println()

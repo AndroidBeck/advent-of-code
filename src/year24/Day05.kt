@@ -1,3 +1,5 @@
+package year24
+
 private fun isCorrectPagesSequence(pages: List<Int>, lessers: List<Int>, greaters: List<Int>): Boolean {
     val map = mutableMapOf<Int, Int>()
     pages.forEachIndexed { i, page ->
@@ -86,10 +88,10 @@ fun getSumOfIncorrectSequencesMiddlePages(rules: List<String>, requests: List<St
 }
 
 fun main() {
-    val (testRules, testRequests) = readText("Day05_test").split("\n\r\n").map { it.split("\n") }
+    val (testRules, testRequests) = readText("year24/Day05_test").split("\n\r\n").map { it.split("\n") }
     check(getSumOfCorrectSequencesMiddlePages(testRules, testRequests) == 143) // 61, 53, and 29
 
-    val (rules, requests) = readText("Day05").split("\n\r\n").map { it.split("\n") }
+    val (rules, requests) = readText("year24/Day05").split("\n\r\n").map { it.split("\n") }
     getSumOfCorrectSequencesMiddlePages(rules, requests).println()
 
     // Part 2

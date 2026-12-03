@@ -1,3 +1,5 @@
+package year24
+
 data class Robot(var px: Int, var py: Int, var vx: Int, var vy: Int) {
     fun move(t: Int, xMax: Int, yMax: Int, xMin: Int = 0, yMin: Int = 0) {
         px = ((px + vx * t) % xMax + xMax) % xMax
@@ -97,8 +99,8 @@ fun getMaxRectangleSquare(matrix: Array<IntArray>): Int {
 }
 
 fun main() {
-    val testInput = readInput("Day14_test")
-    val input = readInput("Day14")
+    val testInput = readInput("year24/Day14_test")
+    val input = readInput("year24/Day14")
     check(quadrantSafety(testInput, xMax = 11, yMax = 7) == 12)
     quadrantSafety(input).println()
 

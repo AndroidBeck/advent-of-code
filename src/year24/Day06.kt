@@ -1,3 +1,5 @@
+package year24
+
 private fun findSymbol(tiles: List<CharArray>, symbol: Char): Pair<Int, Int> {
     tiles.forEachIndexed { y, line ->
         line.forEachIndexed { x, c ->
@@ -89,15 +91,15 @@ fun calcPlacesForObstacle(tiles: List<CharArray>): Int {
 }
 
 fun main() {
-    val testInput = readInput("Day06_test").map { it.toCharArray() } // 10 x 10
+    val testInput = readInput("year24/Day06_test").map { it.toCharArray() } // 10 x 10
     check(calcVisitedTiles(testInput) == 41)
 
-    val input = readInput("Day06").map { it.toCharArray() } // 130 x 130
+    val input = readInput("year24/Day06").map { it.toCharArray() } // 130 x 130
     calcVisitedTiles(input).println() // 4967
 
     // Part 2 (inputs are changed here)
-    val testInput2 = readInput("Day06_test").map { it.toCharArray() } // 10 x 10
+    val testInput2 = readInput("year24/Day06_test").map { it.toCharArray() } // 10 x 10
     check(calcPlacesForObstacle(testInput2) == 6)
-    val input2 = readInput("Day06").map { it.toCharArray() } // 130 x 130
+    val input2 = readInput("year24/Day06").map { it.toCharArray() } // 130 x 130
     calcPlacesForObstacle(input2).println() // 1789
 }

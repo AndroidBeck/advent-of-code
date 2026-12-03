@@ -1,3 +1,5 @@
+package year24
+
 private fun calcStonesAfterNBlinks(originalStones:List<Long>, blinks: Int): Int {
     var stones = originalStones.toList()
     for (i in 1..blinks) {
@@ -50,7 +52,7 @@ private fun calcStonesWithMemory(originalStones:List<Long>, blinks: Int): Long {
 fun main() {
     check(calcStonesAfterNBlinks(mutableListOf(125L, 17L), 6) == 22)
 
-    val input = readInput("Day11")[0].split(" ").map { it.toLong() }
+    val input = readInput("year24/Day11")[0].split(" ").map { it.toLong() }
     calcStonesAfterNBlinks(input, 25).println()
 
     calcStonesWithMemory(input, 75).println()

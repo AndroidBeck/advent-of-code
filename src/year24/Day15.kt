@@ -1,3 +1,5 @@
+package year24
+
 private const val BOX = 'O'
 private const val WALL = '#'
 private const val ROBOT = '@'
@@ -240,15 +242,15 @@ private fun moveDownP2(robotC: Coordinate, matrix: List<CharArray>): Coordinate 
 }
 
 fun main() {
-    val smallTestInput = readText("Day15_small_test")
-    val testInput = readText("Day15_test")
-    val input = readText("Day15")
+    val smallTestInput = readText("year24/Day15_small_test")
+    val testInput = readText("year24/Day15_test")
+    val input = readText("year24/Day15")
 
     check(sumBoxesGPS(smallTestInput) == 2028)
     check(sumBoxesGPS(testInput) == 10092)
     sumBoxesGPS(input).println() // 1577255
 
-    val smallTestP2Input = readText("Day15_small_test_p2")
+    val smallTestP2Input = readText("year24/Day15_small_test_p2")
     check(sumBoxesGPS(smallTestP2Input, p2 = true) == 618)
     check(sumBoxesGPS(smallTestInput, p2 = true) == 1751)
     check(sumBoxesGPS(testInput, p2 = true) == 9021)

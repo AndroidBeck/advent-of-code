@@ -1,7 +1,5 @@
 package year26
 
-import println
-
 fun main() {
     val ids = readInput26(name = "Day01").map { it.toInt() }
 

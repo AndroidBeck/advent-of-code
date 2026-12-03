@@ -1,3 +1,5 @@
+package year24
+
 private fun Coordinate.getNeighbours(matrix: List<List<Int>>): List<Coordinate> {
     val x = this.first
     val y = this.second
@@ -55,10 +57,10 @@ private fun getNumberOfPathsToTops(head: Coordinate, edges: Map<Coordinate, Muta
 
 fun main() {
     check(sumOfAllTrailheadsScores(listOf("0123", "1234", "8765", "9876")) == 1)
-    val testInput = readInput("Day10_test")
+    val testInput = readInput("year24/Day10_test")
     check(sumOfAllTrailheadsScores(testInput) == 36)
 
-    val input = readInput("Day10")
+    val input = readInput("year24/Day10")
     sumOfAllTrailheadsScores(input).println()
 
     // Part 2

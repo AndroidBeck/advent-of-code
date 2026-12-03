@@ -1,3 +1,5 @@
+package year24
+
 import java.lang.StringBuilder
 
 private fun calcFilesystemChecksum(input: String, moveWholeFile: Boolean = false): Long {
@@ -98,7 +100,7 @@ fun main() {
     check(calcFilesystemChecksum("12345") == 60L)
     check(calcFilesystemChecksum("2333133121414131402") == 1928L)
 
-    val input = readText("Day09").trim()
+    val input = readText("year24/Day09").trim()
     calcFilesystemChecksum(input).println()
 
     // Part 2

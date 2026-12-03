@@ -1,3 +1,7 @@
+package year24
+
+import kotlin.invoke
+
 private fun isCorrectEquation(result: Long, numbers: List<Int>, addConcatOp: Boolean): Boolean {
     var isCorrect = false
     val checkResultByRecursion = DeepRecursiveFunction<Pair<Int, Long>, Unit> { (i, midResult) ->
@@ -32,10 +36,10 @@ private fun concat(n1: Long, n2: Long): Long {
 fun main() {
     check(calcSumOfCorrectResults(listOf("6: 1 2 3")) == 6L)
 
-    val testInput = readInput("Day07_test")
+    val testInput = readInput("year24/Day07_test")
     check(calcSumOfCorrectResults(testInput) == 3749L)
 
-    val input = readInput("Day07")
+    val input = readInput("year24/Day07")
     calcSumOfCorrectResults(input).println()
 
     // Part 2

@@ -1,3 +1,5 @@
+package year24
+
 import kotlin.math.abs
 
 fun main() {
@@ -43,12 +45,12 @@ fun main() {
     check(part2(listOf("1000   1000", "200   300", "300   200", "0   200")) == 1700)
 
     // Or read a large test input from the `src/Day01_test.txt` file:
-    val testInput = readInput("Day01_test")
+    val testInput = readInput("year24/Day01_test")
     check(part1(testInput) == 3400)
     check(part2(testInput) == 0)
 
     // Read the input from the `src/Day01.txt` file.
-    val input = readInput("Day01")
+    val input = readInput("year24/Day01")
     part1(input).println()
     part2(input).println()
 }

@@ -1,7 +1,5 @@
 package year26
 
-import println
-
 fun main() {
     val instructions = readInput26(name = "Day02").first().toCharArray()
     // instructions.size.println()

@@ -1,3 +1,5 @@
+package year24
+
 fun minStepsNumber(input: List<String>, fallen: Int, xMax: Int = 70, yMax: Int = 70): Int {
     val corruptBlocks = parseInput(input, fallen)
     return calculateMinSteps(corruptBlocks, xMax, yMax)
@@ -39,8 +41,8 @@ fun firstCoordinateBlockingThePath(input: List<String>, xMax: Int = 70, yMax: In
 }
 
 fun main() {
-    val testInput = readInput("Day18_test")
-    val input = readInput("Day18")
+    val testInput = readInput("year24/Day18_test")
+    val input = readInput("year24/Day18")
     check(minStepsNumber(testInput, xMax = 6, yMax = 6, fallen = 12) == 22)
     minStepsNumber(input, fallen = 1024).println() // 344
 

@@ -1,4 +1,6 @@
-import LogicOp.*
+package year24
+
+import year24.LogicOp.*
 
 private enum class LogicOp { AND, OR, XOR; }
 
@@ -55,9 +57,9 @@ fun calcDecimalOutput(input: String): Long {
 }
 
 fun main() {
-    val testInput = readText("Day24_test")
-    val smallTestInput = readText("Day24_test_small")
-    val input = readText("Day24")
+    val testInput = readText("year24/Day24_test")
+    val smallTestInput = readText("year24/Day24_test_small")
+    val input = readText("year24/Day24")
 
     check(calcDecimalOutput(smallTestInput) == 4L) // 101
     check(calcDecimalOutput(testInput) == 2024L)

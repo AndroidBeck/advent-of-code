@@ -1,3 +1,5 @@
+package year24
+
 fun possibleDesigns(input: List<String>, p2: Boolean = false): Long {
     val patterns = input.first().trim().split(", ").toSet()
     val words = input.takeLast(input.size - 2)
@@ -43,8 +45,8 @@ private fun isDesignPossible(word: String, patterns: Set<String>, lengths: Set<I
 }
 
 fun main() {
-    val testInput = readInput("Day19_test")
-    val input = readInput("Day19")
+    val testInput = readInput("year24/Day19_test")
+    val input = readInput("year24/Day19")
     check(possibleDesigns(testInput) == 6L)
     possibleDesigns(input).println() // 355L
 

@@ -1,4 +1,6 @@
-import Direction.*
+package year24
+
+import year24.Direction.*
 
 private const val EMPTY = '.'
 private const val START = 'S'
@@ -11,7 +13,7 @@ fun minScore(matrix: List<String>, p2: Boolean = false, debug: Boolean = false):
     val (start, finish) = listOf(Coordinate(1, n - 2), Coordinate(n - 2, 1))
     val bestTiles = mutableSetOf(start, finish)
     val directionsOnFinish = mutableMapOf<Direction, Int>()
-    Direction.entries.forEach { directionsOnFinish[it] = Int.MAX_VALUE }
+    entries.forEach { directionsOnFinish[it] = Int.MAX_VALUE }
 
     fun dfs(c: Coordinate, dir: Direction, score: Int): Int {
         if (score < c.getValueIn(scores)) scores[c.y()][c.x()] = score else return score
@@ -67,9 +69,9 @@ private fun printDebugInfo(matrix: List<String>, scores: Array<IntArray>, bestTi
 }
 
 fun main() {
-    val smallTestInput = readInput("Day16_small_test")
-    val testInput = readInput("Day16_test")
-    val input = readInput("Day16")
+    val smallTestInput = readInput("year24/Day16_small_test")
+    val testInput = readInput("year24/Day16_test")
+    val input = readInput("year24/Day16")
     check(minScore(smallTestInput) == 7036)
     check(minScore(testInput) == 11048)
     minScore(input).println() // 127520

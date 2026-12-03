@@ -1,3 +1,5 @@
+package year24
+
 fun calcSafeReports(input: List<String>): Int {
     var safeReportsNum = 0
     input.forEach { line ->
@@ -80,11 +82,11 @@ fun main() {
     check(calcSafeReportsWithTolerance(listOf("88 89 91 91 92 94 97")) == 1)
     check(calcSafeReportsWithTolerance(listOf("1 3 2 1")) == 1)
 
-    val testInput = readInput("Day02_test")
+    val testInput = readInput("year24/Day02_test")
     check(calcSafeReports(testInput) == 3)
     check(calcSafeReportsWithTolerance(testInput) == 4)
 
-    val input = readInput("Day02")
+    val input = readInput("year24/Day02")
     calcSafeReports(input).println()
     calcSafeReportsWithTolerance(input).println()
 }

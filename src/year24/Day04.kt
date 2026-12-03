@@ -1,3 +1,5 @@
+package year24
+
 fun left(i: Int, j: Int, input: List<String>, word: String): Boolean {
     if (j < word.length - 1) return false
     for (k in word.indices) {
@@ -101,13 +103,13 @@ fun searchForXLikeMAS(input: List<String>): Int {
 }
 
 fun main() {
-    val testInput = readInput("Day04_test")
+    val testInput = readInput("year24/Day04_test")
     check(searchForXMAS(testInput) == 18)
 
-    val input = readInput("Day04")
+    val input = readInput("year24/Day04")
     searchForXMAS(input).println()
 
-    val testInput2 = readInput("Day04_test")
+    val testInput2 = readInput("year24/Day04_test")
     check(searchForXLikeMAS(testInput2) == 9)
     searchForXLikeMAS(input).println()
 }

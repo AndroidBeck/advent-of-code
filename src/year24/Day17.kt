@@ -1,3 +1,5 @@
+package year24
+
 private fun getComputerOutput(input: String): String {
     val (regA, regB, regC) = parseRegValues(input)
     val program = parseProgram(input)
@@ -63,9 +65,9 @@ fun findRegAForProgramToCopyItself(input: String): Long {
 }
 
 fun main() {
-    val testInput = readText("Day17_test")
-    val testInput2 = readText("Day17_test2")
-    val input = readText("Day17")
+    val testInput = readText("year24/Day17_test")
+    val testInput2 = readText("year24/Day17_test2")
+    val input = readText("year24/Day17")
 
     computeOutput(program = listOf(2,6), rc = 9, ) // B = 1
     computeOutput(program = listOf(5,0,5,1,5,4), ra = 10, ) // output: 0,1,2

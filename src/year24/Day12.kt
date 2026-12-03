@@ -1,3 +1,5 @@
+package year24
+
 private fun Coordinate.left() = Coordinate(first - 1, second)
 private fun Coordinate.right() = Coordinate(first + 1, second)
 private fun Coordinate.top() = Coordinate(first, second - 1)
@@ -101,9 +103,9 @@ private fun calcDiscountedPrice(input: List<String>): Int {
 fun main() {
     val simpleTestInput = listOf("AAAA", "BBCD", "BBCC", "EEEC")
     check(calcFencingPrice(simpleTestInput) == 140)
-    val testInput = readInput("Day12_test")
+    val testInput = readInput("year24/Day12_test")
     check(calcFencingPrice(testInput) == 1930)
-    val input = readInput("Day12")
+    val input = readInput("year24/Day12")
     calcFencingPrice(input).println()
 
     // Part 2
