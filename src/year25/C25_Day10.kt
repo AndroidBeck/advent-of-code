@@ -1,3 +1,5 @@
+package year25
+
 import java.io.File
 import kotlin.system.exitProcess
 
@@ -8,7 +10,7 @@ data class Machine(
 )
 
 fun main() {
-    val file = File("src/C25_Day10.txt")
+    val file = File("src/year25/C25_Day10.txt")
     if (!file.exists()) {
         System.err.println("Input file src/C25_Day10.txt not found")
         exitProcess(1)
@@ -25,20 +27,20 @@ fun main() {
         val lineNo = idx + 1
 
         // Part 1
-//        val p1 = minPressesLights(m)
+//        val p1 = year25.minPressesLights(m)
 //        if (p1 == Int.MAX_VALUE) {
-//            println("Machine $lineNo: Part1 = NO SOLUTION")
+//            println("year25.Machine $lineNo: Part1 = NO SOLUTION")
 //        } else {
-//            println("Machine $lineNo: Part1 = $p1 presses")
+//            println("year25.Machine $lineNo: Part1 = $p1 presses")
 //            totalPart1 += p1
 //        }
 
         // Part 2
         val p2 = minPressesJolts(m)
         if (p2 == Int.MAX_VALUE) {
-            println("Machine $lineNo: Part2 = NO SOLUTION")
+            println("year25.Machine $lineNo: Part2 = NO SOLUTION")
         } else {
-            println("Machine $lineNo: Part2 = $p2 presses")
+            println("year25.Machine $lineNo: Part2 = $p2 presses")
             totalPart2 += p2
         }
 

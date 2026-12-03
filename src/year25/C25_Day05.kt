@@ -1,7 +1,9 @@
+package year25
+
 import java.io.File
 
 fun main(args: Array<String>) {
-    val fileName = if (args.isNotEmpty()) args[0] else "src/C25_Day05.txt"
+    val fileName = if (args.isNotEmpty()) args[0] else "src/year25/C25_Day05.txt"
     val lines = File(fileName).readLines()
 
     // --- Parse ranges ---

@@ -1,7 +1,9 @@
+package year25
+
 import java.io.File
 
 fun main() {
-    val lines = File("src/C25_Day12.txt").readLines()
+    val lines = File("src/year25/C25_Day12.txt").readLines()
 
     val regions = mutableListOf<Pair<Pair<Int, Int>, IntArray>>()
 

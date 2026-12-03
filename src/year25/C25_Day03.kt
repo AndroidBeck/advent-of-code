@@ -1,4 +1,7 @@
+package year25
+
 import java.io.File
+import kotlin.text.iterator
 
 /**
  * Returns the maximum joltage (as Long) that can be formed
@@ -36,7 +39,7 @@ fun maxJoltageForK(bank: String, k: Int): Long {
 }
 
 fun main() {
-    val filePath = "src/C25_Day03.txt"
+    val filePath = "src/year25/C25_Day03.txt"
     val lines = File(filePath).readLines()
 
     var totalPart1 = 0L

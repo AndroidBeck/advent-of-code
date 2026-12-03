@@ -1,7 +1,9 @@
+package year25
+
 import java.io.File
 
 fun main() {
-    val file = File("src/C25_Day01.txt")
+    val file = File("src/year25/C25_Day01.txt")
     if (!file.exists()) {
         error("Input file C25_Day01.txt not found!")
     }

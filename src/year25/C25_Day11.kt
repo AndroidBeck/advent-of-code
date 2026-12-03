@@ -1,8 +1,10 @@
+package year25
+
 import java.io.File
 import java.math.BigInteger
 
 fun main() {
-    val br = File("src/C25_Day11.txt").bufferedReader()
+    val br = File("src/year25/C25_Day11.txt").bufferedReader()
 
     // adjacency list: device -> list of outputs
     val graph = mutableMapOf<String, MutableList<String>>()

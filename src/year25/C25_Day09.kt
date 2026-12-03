@@ -1,3 +1,5 @@
+package year25
+
 import java.io.File
 import kotlin.math.abs
 import kotlin.math.max
@@ -6,7 +8,7 @@ import kotlin.math.min
 data class MyPoint(val x: Int, val y: Int)
 
 fun main() {
-    val points = File("src/C25_Day09.txt")
+    val points = File("src/year25/C25_Day09.txt")
         .readLines()
         .mapNotNull { line ->
             val t = line.trim()

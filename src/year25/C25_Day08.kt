@@ -1,3 +1,5 @@
+package year25
+
 import java.io.File
 import java.util.PriorityQueue
 
@@ -159,7 +161,7 @@ fun solvePart2(points: List<Point>): Long {
 }
 
 fun main() {
-    val points = readPoints("src/C25_Day08.txt")
+    val points = readPoints("src/year25/C25_Day08.txt")
 
     val part1 = solvePart1(points)
     println(part1)

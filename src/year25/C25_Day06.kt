@@ -1,7 +1,9 @@
+package year25
+
 import java.io.File
 
 fun main() {
-    val lines = File("src/C25_Day06.txt").readLines()
+    val lines = File("src/year25/C25_Day06.txt").readLines()
     if (lines.isEmpty()) {
         println("Input file is empty")
         return

@@ -1,8 +1,10 @@
+package year25
+
 import java.io.File
 
 fun main() {
     // Read your puzzle input: single long line with ranges.
-    val line = File("src/C25_Day02.txt").readText().trim()
+    val line = File("src/year25/C25_Day02.txt").readText().trim()
 
     // Parse "a-b,c-d,..." into List<LongRange>
     val ranges: List<LongRange> = line

@@ -1,7 +1,9 @@
+package year25
+
 import java.io.File
 
 fun main() {
-    val grid = File("src/C25_Day07.txt").readLines()
+    val grid = File("src/year25/C25_Day07.txt").readLines()
 
     val part1 = countSplits(grid)
     val part2 = countTimelinesQuantum(grid)

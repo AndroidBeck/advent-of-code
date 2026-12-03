@@ -1,8 +1,10 @@
+package year25
+
 import java.io.File
 import java.util.ArrayDeque
 
 fun main() {
-    val inputPath = "src/C25_Day04.txt"
+    val inputPath = "src/year25/C25_Day04.txt"
     val lines = File(inputPath)
         .readLines()
         .filter { it.isNotBlank() }
