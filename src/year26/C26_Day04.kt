@@ -13,6 +13,9 @@ fun main() {
     }
     "Part1: $totalInstr".println()
 
+    val barcode = barcodes.joinToString("")
+    "Part2 (single barcode): ${findMinInstructions(barcode)}".println()
+
 }
 
 private fun findMinInstructions(code: String): Int {
@@ -27,24 +30,17 @@ private fun findMinInstructions(code: String): Int {
 }
 
 private fun isInstrMatchesCode(instruction: String, end: String): Boolean {
-    "instr = $instruction, end = $end".println()
+    // "instr = $instruction, end = $end".println()
     var i = 0
     val currInstr = instruction.toCharArray()
     end.forEach { c ->
-        if (c == '?') {
-        /* Ok */
-            "c==? - continue".println()
-        }
+        if (c == '?') { /* Ok */ }
         else if (currInstr[i] == '?') {
-            "i=$i, currInstr=${currInstr.joinToString("")}}, c = $c. ok, continue".println()
-
             currInstr[i] = c
         } else if (currInstr[i] != c) {
-            "i=$i. currInstr=${currInstr.joinToString("")}}, c = $c. return false".println()
             return false
         }
         if (i < currInstr.size - 1) i++ else i = 0
-        "i became $i".println()
     }
     return true
 }
