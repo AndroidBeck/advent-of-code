@@ -48,12 +48,3 @@ private fun calcDistance(from: Char, to: Char, pattern: String): Int {
     return dist
 }
 
-// red (r), orange (o), yellow (y), green (g), blue (b), and violet (v)
-internal enum class Color(var char: Char) {
-    RED('r'),
-    ORANGE('o'),
-    YELLOW('y'),
-    GREEN('g'),
-    BLUE('b'),
-    VIOLET('v'),
-}
