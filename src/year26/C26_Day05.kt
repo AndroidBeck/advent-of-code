@@ -1,7 +1,5 @@
 package year26
 
-import java.lang.ProcessBuilder.Redirect.to
-
 /**
  * Starting from 0, you could obtain the following numbers with at most three button presses
  * (where each number is followed by an example method to obtain it):
@@ -9,8 +7,11 @@ import java.lang.ProcessBuilder.Redirect.to
 
 fun main() {
     test()
-    "Tests OK".println()
+    part1()
+    part2()
+}
 
+private fun part1(): Int {
     val operations = getOperations()
     val results = mutableSetOf(0)
     repeat(3) {
@@ -23,7 +24,44 @@ fun main() {
         results.addAll(newResults)
     }
     "Part1: Sum = ${results.sum()} (results.size = ${results.size})".println()
+    return results.sum()
 }
+
+private fun part2(): Int {
+    val operations = getOperations()
+    val results = mutableSetOf(0)
+    var i = 0
+    do {
+        i++
+        val newResults = mutableListOf<Int>()
+        results.forEach {
+            operations.forEach { operation ->
+                newResults.add(it.safety(operation))
+            }
+        }
+    } while (results.addAll(newResults))
+    "Part2: Sum = ${results.sum()} (iterations = $i, results.size = ${results.size})".println()
+    return results.sum()
+}
+
+private fun test() {
+    val operations = getOperations()
+    check(operations[1](999) == 999)
+    "Tests OK".println()
+}
+
+// [*9] [0->3] [/3] [*5] [5] [oct] [1->9] [9] [bksp]
+private fun getOperations() = listOf(
+    multiplyBy(9),
+    replaceAll(from = 0, to = 3),
+    divideBy(3),
+    multiplyBy(5),
+    pushDigit(5),
+    toOctal(),
+    replaceAll(from = 1, to = 9),
+    pushDigit(9),
+    bksp(),
+)
 
 private typealias Operation = (Int) -> Int
 
@@ -51,21 +89,4 @@ private fun replaceAll(from: Int, to: Int): Operation = {
     result
 }
 
-// [*9] [0->3] [/3] [*5] [5] [oct] [1->9] [9] [bksp]
-private fun getOperations() = listOf(
-    multiplyBy(9),
-    replaceAll(from = 0, to = 3),
-    divideBy(3),
-    multiplyBy(5),
-    pushDigit(5),
-    toOctal(),
-    replaceAll(from = 1, to = 9),
-    pushDigit(9),
-    bksp(),
-)
-
-private fun test() {
-    val operations = getOperations()
-    operations[1](999).println()
-    check(operations[1](999) == 999)
-}
+private fun Int.safety(operation: Operation): Int = operation(this).takeIf { it in 0..9999 } ?: this
